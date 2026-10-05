@@ -1,0 +1,15 @@
+assay,mutant,rank,model,response,input_path,usage_json
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,T70S+Q158K,1,gpt-5.6-sol,"{""ranking"": [""T70S+Q158K"", ""F24Y+Q158K"", ""S62N+Q158K"", ""V90S+Q158K"", ""T10G+I31T"", ""F24Y+S62N+T70S+V81T+D88Q+V90S+H99Y"", ""F24Y+I31T+S62N+T70S+V81T+D88Q+V90S"", ""F24Y+S62N+T70S+V81T+D88Q+V90S+H99Y+Q158K"", ""I31T+H99R"", ""I31T+S62N+T70S+V81T+D88Q+V90S+H99Y"", ""F24Y+I31T+S62N+V81T+D88Q+V90S+H99Y"", ""F24Y+I31T+S62N+T70S+V81T+D88Q+V90S+H99Y"", ""T10G+I31T+H99R"", ""F24Y+I31T+S62N+T70S+V81T+D88Q+V90S+H99Y+Q158K""]}",/Users/shobhnik/Documents/Research/AI for Science/PFArena/PFArena/T2_measurement_free_multi_mutant_ranking/norm_data/FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50_random_multi.csv,"{""completion_tokens"": 4752, ""prompt_tokens"": 1025, ""total_tokens"": 5777, ""completion_tokens_details"": {""accepted_prediction_tokens"": 0, ""audio_tokens"": 0, ""reasoning_tokens"": 4426, ""rejected_prediction_tokens"": 0, ""text_tokens"": null}, ""prompt_tokens_details"": {""audio_tokens"": 0, ""cache_write_tokens"": 0, ""cached_tokens"": 0, ""image_tokens"": null, ""text_tokens"": null}}"
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,F24Y+Q158K,2,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,S62N+Q158K,3,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,V90S+Q158K,4,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,T10G+I31T,5,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,F24Y+S62N+T70S+V81T+D88Q+V90S+H99Y,6,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,F24Y+I31T+S62N+T70S+V81T+D88Q+V90S,7,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,F24Y+S62N+T70S+V81T+D88Q+V90S+H99Y+Q158K,8,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,I31T+H99R,9,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,I31T+S62N+T70S+V81T+D88Q+V90S+H99Y,10,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,F24Y+I31T+S62N+V81T+D88Q+V90S+H99Y,11,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,F24Y+I31T+S62N+T70S+V81T+D88Q+V90S+H99Y,12,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,T10G+I31T+H99R,13,,,,
+FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50,F24Y+I31T+S62N+T70S+V81T+D88Q+V90S+H99Y+Q158K,14,,,,

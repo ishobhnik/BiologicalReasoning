@@ -1,0 +1,2 @@
+setting,num_assays,num_queries,NMS@40,Recall@40,missing_assays,unknown_assays,assays_below_budget,assays_with_incomplete_candidate_ranking,mean_illegal_predictions_within_budget,mean_duplicate_predictions_within_budget,total_invalid_ground_truth_score_rows,total_invalid_ground_truth_mutant_rows,total_duplicate_ground_truth_mutants_collapsed
+T1_single_mutant_generation,123,123,0.7936624465383245,0.02296747967479675,2,0,0,0,1.5203252032520325,0.0,0,0,0

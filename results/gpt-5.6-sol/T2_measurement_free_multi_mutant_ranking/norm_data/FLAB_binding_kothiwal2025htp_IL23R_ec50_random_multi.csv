@@ -1,0 +1,14 @@
+assay,mutant,rank,model,response,input_path,usage_json
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102A+G109A+P110Y,1,gpt-5.6-sol,"{""ranking"": [""T102A+G109A+P110Y"", ""P103W+Y105L+Y107F"", ""T102H+Y105F+R108A+G109V+P110A"", ""T102S+G106S+Y107I+R108K+G109Y+P110A"", ""T102A+G106A+Y107T+G109Y+P110H"", ""T102H+Y105F+G106S+Y107L+R108A+G109Y+P110R"", ""G106R+Y107V+R108A+G109Y+P110H"", ""T102G+P103I+R104K+Y105H+G106F+Y107E+R108Y+P110R"", ""T102G+P103L+R104Y+Y105H+G106Y+Y107D+R108Y+G109R+P110T"", ""T102A+P103R+R104W+Y105L+G106L+Y107G+R108Y+G109W+P110Q"", ""T102G+P103W+R104K+Y105W+G106F+Y107E+R108Y+G109R+P110A"", ""T102A+P103R+R104D+Y105R+G106L+Y107G+G109W+P110Y"", ""T102S+P103G+R104Y+Y105L+G106D+Y107L+R108G+G109E+P110G""]}",/Users/shobhnik/Documents/Research/AI for Science/PFArena/PFArena/T2_measurement_free_multi_mutant_ranking/norm_data/FLAB_binding_kothiwal2025htp_IL23R_ec50_random_multi.csv,"{""completion_tokens"": 4090, ""prompt_tokens"": 1107, ""total_tokens"": 5197, ""completion_tokens_details"": {""accepted_prediction_tokens"": 0, ""audio_tokens"": 0, ""reasoning_tokens"": 3690, ""rejected_prediction_tokens"": 0, ""text_tokens"": null}, ""prompt_tokens_details"": {""audio_tokens"": 0, ""cache_write_tokens"": 1104, ""cached_tokens"": 0, ""image_tokens"": null, ""text_tokens"": null}}"
+FLAB_binding_kothiwal2025htp_IL23R_ec50,P103W+Y105L+Y107F,2,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102H+Y105F+R108A+G109V+P110A,3,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102S+G106S+Y107I+R108K+G109Y+P110A,4,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102A+G106A+Y107T+G109Y+P110H,5,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102H+Y105F+G106S+Y107L+R108A+G109Y+P110R,6,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,G106R+Y107V+R108A+G109Y+P110H,7,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102G+P103I+R104K+Y105H+G106F+Y107E+R108Y+P110R,8,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102G+P103L+R104Y+Y105H+G106Y+Y107D+R108Y+G109R+P110T,9,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102A+P103R+R104W+Y105L+G106L+Y107G+R108Y+G109W+P110Q,10,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102G+P103W+R104K+Y105W+G106F+Y107E+R108Y+G109R+P110A,11,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102A+P103R+R104D+Y105R+G106L+Y107G+G109W+P110Y,12,,,,
+FLAB_binding_kothiwal2025htp_IL23R_ec50,T102S+P103G+R104Y+Y105L+G106D+Y107L+R108G+G109E+P110G,13,,,,

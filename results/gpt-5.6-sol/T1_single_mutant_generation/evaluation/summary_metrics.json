@@ -1,0 +1,32 @@
+{
+  "ground_truth_dir": "/Users/shobhnik/Documents/Research/AI for Science/PFArena/PFArena/T1_single_mutant_generation/norm_data",
+  "metrics": {
+    "NMS@40": 0.7936624465383245,
+    "Recall@40": 0.02296747967479675
+  },
+  "num_assays": 123,
+  "num_queries": 123,
+  "predictions_path": "/Users/shobhnik/Documents/Research/AI for Science/PFArena/results/gpt-5.6-sol/T1_single_mutant_generation/norm_data",
+  "problem_assays": {
+    "assays_below_budget": {},
+    "assays_with_incomplete_candidate_ranking": {},
+    "missing_assays": [
+      "MAVEDB_urn_mavedb_00000092-a-1",
+      "PROTEINGYM_A0A2Z5U3Z0_9INFA_Doud_2016"
+    ],
+    "unknown_assays": []
+  },
+  "quality": {
+    "assays_below_budget": 0,
+    "assays_with_incomplete_candidate_ranking": 0,
+    "mean_duplicate_predictions_within_budget": 0.0,
+    "mean_illegal_predictions_within_budget": 1.5203252032520325,
+    "missing_assays": 2,
+    "total_duplicate_ground_truth_mutants_collapsed": 0,
+    "total_invalid_ground_truth_mutant_rows": 0,
+    "total_invalid_ground_truth_score_rows": 0,
+    "unknown_assays": 0
+  },
+  "setting": "T1_single_mutant_generation",
+  "strict": false
+}

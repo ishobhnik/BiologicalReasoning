@@ -1,0 +1,12 @@
+assay,mutant,rank,model,response,input_path,usage_json
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,K58S+P75R,1,gpt-5.6-sol,"{""ranking"": [""K58S+P75R"", ""K58S+V65P"", ""K58S+G223P"", ""V65P+P75R"", ""P75R+G223P"", ""K58S+V65P+P75R"", ""K58S+P75R+G223P"", ""V65P+G223P"", ""K58S+V65P+G223P"", ""V65P+P75R+G223P"", ""K58S+V65P+P75R+G223P""]}",/Users/shobhnik/Documents/Research/AI for Science/PFArena/PFArena/T2_measurement_free_multi_mutant_ranking/norm_data/FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd_random_multi.csv,"{""completion_tokens"": 3464, ""prompt_tokens"": 875, ""total_tokens"": 4339, ""completion_tokens_details"": {""accepted_prediction_tokens"": 0, ""audio_tokens"": 0, ""reasoning_tokens"": 3303, ""rejected_prediction_tokens"": 0, ""text_tokens"": null}, ""prompt_tokens_details"": {""audio_tokens"": 0, ""cache_write_tokens"": 0, ""cached_tokens"": 0, ""image_tokens"": null, ""text_tokens"": null}}"
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,K58S+V65P,2,,,,
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,K58S+G223P,3,,,,
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,V65P+P75R,4,,,,
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,P75R+G223P,5,,,,
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,K58S+V65P+P75R,6,,,,
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,K58S+P75R+G223P,7,,,,
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,V65P+G223P,8,,,,
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,K58S+V65P+G223P,9,,,,
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,V65P+P75R+G223P,10,,,,
+FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd,K58S+V65P+P75R+G223P,11,,,,

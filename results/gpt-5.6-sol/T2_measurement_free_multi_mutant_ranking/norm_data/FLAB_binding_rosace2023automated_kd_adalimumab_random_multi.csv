@@ -1,0 +1,12 @@
+assay,mutant,rank,model,response,input_path,usage_json
+FLAB_binding_rosace2023automated_kd_adalimumab,K23A+G49S,1,gpt-5.6-sol,"{""ranking"": [""K23A+G49S"", ""K23A+G49S+G55S"", ""A40P+T52S"", ""K23A+A40P"", ""K23A+A40P+T52S"", ""A40P+G49S"", ""A40P+G55S"", ""K23A+G49S+G55S+A215P"", ""K23A+G49S+W53P+G55S"", ""G49S+T52S+W53P+A215P"", ""A40P+W53P+G55S+A215P""]}",/Users/shobhnik/Documents/Research/AI for Science/PFArena/PFArena/T2_measurement_free_multi_mutant_ranking/norm_data/FLAB_binding_rosace2023automated_kd_adalimumab_random_multi.csv,"{""completion_tokens"": 3431, ""prompt_tokens"": 886, ""total_tokens"": 4317, ""completion_tokens_details"": {""accepted_prediction_tokens"": 0, ""audio_tokens"": 0, ""reasoning_tokens"": 3258, ""rejected_prediction_tokens"": 0, ""text_tokens"": null}, ""prompt_tokens_details"": {""audio_tokens"": 0, ""cache_write_tokens"": 0, ""cached_tokens"": 0, ""image_tokens"": null, ""text_tokens"": null}}"
+FLAB_binding_rosace2023automated_kd_adalimumab,K23A+G49S+G55S,2,,,,
+FLAB_binding_rosace2023automated_kd_adalimumab,A40P+T52S,3,,,,
+FLAB_binding_rosace2023automated_kd_adalimumab,K23A+A40P,4,,,,
+FLAB_binding_rosace2023automated_kd_adalimumab,K23A+A40P+T52S,5,,,,
+FLAB_binding_rosace2023automated_kd_adalimumab,A40P+G49S,6,,,,
+FLAB_binding_rosace2023automated_kd_adalimumab,A40P+G55S,7,,,,
+FLAB_binding_rosace2023automated_kd_adalimumab,K23A+G49S+G55S+A215P,8,,,,
+FLAB_binding_rosace2023automated_kd_adalimumab,K23A+G49S+W53P+G55S,9,,,,
+FLAB_binding_rosace2023automated_kd_adalimumab,G49S+T52S+W53P+A215P,10,,,,
+FLAB_binding_rosace2023automated_kd_adalimumab,A40P+W53P+G55S+A215P,11,,,,
