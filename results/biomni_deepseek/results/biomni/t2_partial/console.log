@@ -1,0 +1,53 @@
+task=T2_measurement_free_multi_mutant_ranking setting=T2_measurement_free_multi_mutant_ranking
+data_dir=/data1/home/nitinvetcha/PFArena/PFArena/T2_measurement_free_multi_mutant_ranking
+num_queries=74
+agent_llm=deepseek-ai/DeepSeek-V4-Pro source=Custom base_url=https://api.deepinfra.com/v1/openai
+agent_max_tokens=24576 deepseek_thinking=False deepseek_thinking_type=enabled deepseek_reasoning_effort=high
+agent_api_key_configured=yes
+use_tool_retriever=True max_tool_rounds=40 require_tool_use=True
+artifact_run_id=t2_full_20261021_223631
+artifact_run_root=/data1/home/nitinvetcha/PFArena/agent_artifacts/runs/t2_full_20261021_223631
+gpu_dispatch=False base_url=disabled jobs_dir=/data1/home/nitinvetcha/PFArena/agent_artifacts/gpu_dispatch_jobs gpu_timeout=600 gpu_code_dispatch=True
+query_start 1/74 index=0 task=T2_measurement_free_multi_mutant_ranking assay=COMBINGYM_CreiLOV_fluorescence_log_mean
+progress [----------------------------] 1/74 queries   1.4% elapsed 07:50query_start 2/74 index=1 task=T2_measurement_free_multi_mutant_ranking assay=COMBINGYM_HIV-1_protease_fitness
+progress [----------------------------] 2/74 queries   2.7% elapsed 09:52query_start 3/74 index=2 task=T2_measurement_free_multi_mutant_ranking assay=COMBINGYM_SaCas9_editing_activity_mean
+progress [#---------------------------] 3/74 queries   4.1% elapsed 19:52query_start 4/74 index=3 task=T2_measurement_free_multi_mutant_ranking assay=COMBINGYM_SpCas9_editing_activity_mean
+progress [#---------------------------] 4/74 queries   5.4% elapsed 26:38query_start 5/74 index=4 task=T2_measurement_free_multi_mutant_ranking assay=COMBINGYM_bnAbs_CR6261_H1_binding_H1_mean
+progress [#---------------------------] 5/74 queries   6.8% elapsed 32:54query_start 6/74 index=5 task=T2_measurement_free_multi_mutant_ranking assay=COMBINGYM_bnAbs_CR9114_H1_binding_H1_mean
+progress [##--------------------------] 6/74 queries   8.1% elapsed 40:56query_start 7/74 index=6 task=T2_measurement_free_multi_mutant_ranking assay=COMBINGYM_eqFP611_blue_fluorescence
+progress [##--------------------------] 7/74 queries   9.5% elapsed 49:04query_start 8/74 index=7 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_hie2023efficient_MEDIUCA_H1Solomon_Kd
+progress [###-------------------------] 8/74 queries  10.8% elapsed 59:04query_start 9/74 index=8 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_hutchinson2023enhancement_multikd_fab
+progress [###-------------------------] 9/74 queries  12.2% elapsed 1:05:57query_start 10/74 index=9 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_hutchinson2023enhancement_top200kd_fab
+progress [###-------------------------] 10/74 queries  13.5% elapsed 1:13:10query_start 11/74 index=10 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_kothiwal2025htp_IL23R_ec50
+progress [####------------------------] 11/74 queries  14.9% elapsed 1:23:41query_start 12/74 index=11 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_li2023machine_scFv-SARS-CoV-2_affinity2
+progress [####------------------------] 12/74 queries  16.2% elapsed 1:34:21query_start 13/74 index=12 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_makowksi2022cooptimization_iso_ant
+progress [####------------------------] 13/74 queries  17.6% elapsed 1:41:01query_start 14/74 index=13 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_peterson2024integrated_ab_H1HA_kd
+progress [#####-----------------------] 14/74 queries  18.9% elapsed 1:51:01query_start 15/74 index=14 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_rosace2023automated_kd_adalimumab
+progress [#####-----------------------] 15/74 queries  20.3% elapsed 1:52:06query_start 16/74 index=15 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_shanehsazzadeh2024igdesign_Bimagrumab-ACVR2B_kd
+progress [######----------------------] 16/74 queries  21.6% elapsed 1:56:18query_start 17/74 index=16 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_shanehsazzadeh2024igdesign_Eculizumab-C5_kd
+progress [######----------------------] 17/74 queries  23.0% elapsed 1:59:24query_start 18/74 index=17 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_shanehsazzadeh2024igdesign_Osocimab-FXI_kd
+progress [######----------------------] 18/74 queries  24.3% elapsed 2:07:03query_start 19/74 index=18 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_shanehsazzadeh2024igdesign_Spesolimab-IL36R_kd
+progress [#######---------------------] 19/74 queries  25.7% elapsed 2:08:56query_start 20/74 index=19 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_shanehsazzadeh2024igdesign_Tezepelumab-TSLP_kd
+progress [#######---------------------] 20/74 queries  27.0% elapsed 2:17:36query_start 21/74 index=20 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_shanehsazzadeh2024igdesign_Utomilumab-TNFRSF9_kd
+progress [#######---------------------] 21/74 queries  28.4% elapsed 2:20:14query_start 22/74 index=21 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50
+task=T2_measurement_free_multi_mutant_ranking setting=T2_measurement_free_multi_mutant_ranking
+data_dir=/data1/home/nitinvetcha/PFArena/PFArena/T2_measurement_free_multi_mutant_ranking
+num_queries=74
+agent_llm=deepseek-ai/DeepSeek-V4-Pro source=Custom base_url=https://api.deepinfra.com/v1/openai
+agent_max_tokens=24576 deepseek_thinking=False deepseek_thinking_type=enabled deepseek_reasoning_effort=high
+agent_api_key_configured=yes
+use_tool_retriever=True max_tool_rounds=40 require_tool_use=True
+artifact_run_id=t2_full_20261021_223631
+artifact_run_root=/data1/home/nitinvetcha/PFArena/agent_artifacts/runs/t2_full_20261021_223631
+gpu_dispatch=False base_url=disabled jobs_dir=/data1/home/nitinvetcha/PFArena/agent_artifacts/gpu_dispatch_jobs gpu_timeout=600 gpu_code_dispatch=True
+resume_existing completed=21/74 next_index=21
+query_start 22/74 index=21 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_shanker2024unsupervised_Ly1404-BQ.1.1_IC50
+progress [########--------------------] 22/74 queries  29.7% elapsed 07:40query_start 23/74 index=22 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_binding_warszawski2019_d44_Kd
+progress [########--------------------] 23/74 queries  31.1% elapsed 17:50query_start 24/74 index=23 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_expression_adams2017measuring_4420-fluorescein_exp_er
+progress [#########-------------------] 24/74 queries  32.4% elapsed 19:14query_start 25/74 index=24 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_polyreactivity_rosace2023automated_CICRT1_adalimumab
+progress [#########-------------------] 25/74 queries  33.8% elapsed 25:21query_start 26/74 index=25 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_thermostability_hutchinson2023enhancement_multitm1_igg
+progress [#########-------------------] 26/74 queries  35.1% elapsed 32:40query_start 27/74 index=26 task=T2_measurement_free_multi_mutant_ranking assay=FLAB_thermostability_rosace2023automated_tm1_adalimumab
+progress [##########------------------] 27/74 queries  36.5% elapsed 36:19query_start 28/74 index=27 task=T2_measurement_free_multi_mutant_ranking assay=MEGASCALE_processed_dataset2_3_1CSQ.pdb_protein_stability
+progress [##########------------------] 28/74 queries  37.8% elapsed 40:38query_start 29/74 index=28 task=T2_measurement_free_multi_mutant_ranking assay=MEGASCALE_processed_dataset2_3_1F0M.pdb_protein_stability
+progress [##########------------------] 29/74 queries  39.2% elapsed 47:53query_start 30/74 index=29 task=T2_measurement_free_multi_mutant_ranking assay=MEGASCALE_processed_dataset2_3_1O6X.pdb_protein_stability
+progress [###########-----------------] 30/74 queries  40.5% elapsed 51:32query_start 31/74 index=30 task=T2_measurement_free_multi_mutant_ranking assay=MEGASCALE_processed_dataset2_3_1PSE.pdb_protein_stability

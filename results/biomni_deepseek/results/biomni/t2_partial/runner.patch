@@ -1,0 +1,169 @@
+diff --git a/code/agent/agent_native_common.py b/code/agent/agent_native_common.py
+index 0e5060a..9215476 100755
+--- a/code/agent/agent_native_common.py
++++ b/code/agent/agent_native_common.py
+@@ -271,7 +271,7 @@ def normalize_openai_base_url(url: str | None) -> str | None:
+     if not url:
+         return None
+     cleaned = url.rstrip("/")
+-    return cleaned if cleaned.endswith("/v1") else cleaned + "/v1"
++    return cleaned if cleaned.endswith(("/v1", "/v1/openai")) else cleaned + "/v1"
+ 
+ 
+ def resolve_api_key(name: str | None) -> tuple[str | None, str | None]:
+@@ -352,6 +352,7 @@ def create_custom_chat_openai(
+     deepseek_thinking: bool,
+     deepseek_thinking_type: str,
+     deepseek_reasoning_effort: str,
++    capture_trace: bool = False,
+ ) -> Any:
+     from langchain_openai import ChatOpenAI
+ 
+@@ -365,6 +366,14 @@ def create_custom_chat_openai(
+ 
+         chat_openai_cls = _CustomChatOpenAINoStop
+ 
++    if capture_trace:
++        from trace_capture import RawResponseCaptureMixin
++
++        class _TraceChatOpenAI(RawResponseCaptureMixin, chat_openai_cls):
++            pass
++
++        chat_openai_cls = _TraceChatOpenAI
++
+     kwargs: dict[str, Any] = {
+         "model": model,
+         "max_tokens": max_tokens,
+@@ -429,6 +438,7 @@ def install_custom_get_llm_patch(a1_module: Any, args: argparse.Namespace):
+                 deepseek_thinking=use_deepseek_thinking,
+                 deepseek_thinking_type=args.deepseek_thinking_type,
+                 deepseek_reasoning_effort=args.deepseek_reasoning_effort,
++                capture_trace=getattr(args, "capture_trace", False),
+             )
+         return original_get_llm(
+             model=model,
+@@ -1155,6 +1165,7 @@ def run_agent_go(
+     max_tool_rounds: int,
+     enforce_max_tool_rounds: bool,
+     require_tool_use: bool,
++    trace: Any = None,
+ ) -> tuple[list[Any], str]:
+     if not enforce_max_tool_rounds:
+         return agent.go(prompt)
+@@ -1281,7 +1292,12 @@ def run_agent_go(
+         ):
+             system_prompt += " Do not use markdown code blocks (```) - use <execute> tags instead."
+ 
+-        response = agent.llm.invoke([SystemMessage(content=system_prompt)] + messages)
++        call_messages = [SystemMessage(content=system_prompt)] + messages
++        if trace is None:
++            response = agent.llm.invoke(call_messages)
++        else:
++            with trace.active():
++                response = agent.llm.invoke(call_messages, config={"callbacks": [trace]})
+         msg = close_incomplete_tags(normalize_response_content(response.content)).strip()
+ 
+         answer_match = re.search(r"<solution>(.*?)</solution>", msg, re.DOTALL | re.IGNORECASE)
+@@ -1336,7 +1352,11 @@ def run_agent_go(
+                 continue
+ 
+             execute_count += 1
++            if trace is not None:
++                trace.emit("execute_start", round=execute_count, code=execute_payload)
+             result = execute_code(execute_payload)
++            if trace is not None:
++                trace.emit("observation", round=execute_count, content=result)
+             observation_message_cls = HumanMessage if requires_user_role_observation(agent.llm) else AIMessage
+             observation = observation_message_cls(content=f"\n<observation>{result}</observation>".strip())
+             messages.append(observation)
+@@ -1388,6 +1408,10 @@ def run_agent_go(
+ 
+ 
+ def complete_prediction(query: NativeQuery, llm_ranking: list[str], top_k: int) -> tuple[list[str], dict[str, int]]:
++    if query.task in (TASK_BY_ID["2"], TASK_BY_ID["3"], TASK_BY_ID["4"]):
++        return complete_closed_set_ranking(
++            query.assay, query.record.wildtype_sequence, query.candidates, llm_ranking
++        )
+     if query.task == TASK_BY_ID["1"]:
+         seen: set[str] = set()
+         ranking: list[str] = []
+@@ -1439,6 +1463,16 @@ def run_one_query(query: NativeQuery, args: argparse.Namespace, api_key: str | N
+     os.environ["BIOMNI_AGENT_ARTIFACT_DIR"] = str(artifact_dir)
+     os.environ["BIOMNI_ALPHAFOLD_ARTIFACT_DIR"] = str(alphafold_artifact_dir)
+     artifact_dir.mkdir(parents=True, exist_ok=True)
++    trace = None
++    if getattr(args, "capture_trace", False):
++        from trace_capture import TraceCapture
++        trace = TraceCapture(
++            artifact_dir / "trace.jsonl",
++            lambda text: redact_log_text(text, collect_log_secrets(api_key)),
++        )
++        trace.emit("query_start", task=query.task, assay=query.assay,
++                   model=args.agent_llm, base_url=args.agent_base_url,
++                   controlled_loop=args.enforce_max_tool_rounds)
+     alphafold_artifact_dir.mkdir(parents=True, exist_ok=True)
+     ensure_pythonpath_entries(ROOT, ROOT / "biomni")
+ 
+@@ -1531,6 +1565,7 @@ def run_one_query(query: NativeQuery, args: argparse.Namespace, api_key: str | N
+                     max_tool_rounds=args.max_tool_rounds,
+                     enforce_max_tool_rounds=args.enforce_max_tool_rounds,
+                     require_tool_use=args.require_tool_use,
++                    trace=trace,
+                 )
+                 print("AGENT_GO_DONE", flush=True)
+     except KeyboardInterrupt:
+@@ -1557,6 +1592,11 @@ def run_one_query(query: NativeQuery, args: argparse.Namespace, api_key: str | N
+     final_ranking, quality = complete_prediction(query, llm_ranking, top_k=args.top_k)
+     tool_summary = extract_tool_summary(log_items, final)
+     elapsed = time.monotonic() - started
++    if trace is not None:
++        from trace_capture import parse_diagnostics
++        trace.emit("query_end", final_response=final, error=error,
++                   parse=parse_diagnostics(final), quality=quality,
++                   num_candidates=len(query.candidates), num_final=len(final_ranking))
+ 
+     return {
+         "index": query.index,
+@@ -1572,6 +1612,7 @@ def run_one_query(query: NativeQuery, args: argparse.Namespace, api_key: str | N
+         "anchor_dms_score": query.anchor_dms_score,
+         "num_single_context": len(query.single_context),
+         "artifact_dir": str(artifact_dir),
++        "trace_path": str(trace.path) if trace is not None else None,
+         "alphafold_artifact_dir": str(alphafold_artifact_dir),
+         "source_path": query.source_path,
+         "num_candidates": len(query.candidates),
+@@ -1727,6 +1768,8 @@ def parse_args(task: str) -> argparse.Namespace:
+     )
+     parser.add_argument("--fail-fast", action="store_true")
+     parser.add_argument("--dry-run", action="store_true")
++    parser.add_argument("--capture-trace", action="store_true",
++                        help="Save per-call responses, metadata and tool events in each query's trace.jsonl.")
+     if task in {TASK_BY_ID["3"], TASK_BY_ID["4"]}:
+         parser.add_argument("--start-group-index", type=int, default=None)
+         parser.add_argument("--max-groups", dest="max_items", type=int, default=None)
+@@ -1844,7 +1887,11 @@ def main_for_task(task: str) -> int:
+ 
+     prediction_item_column = "mutant"
+     log_secrets = collect_log_secrets(api_key)
+-    with output_csv.open(pred_mode, newline="") as pred_handle, audit_jsonl.open(audit_mode) as audit_handle, a1_log.open(log_mode) as log_handle:
++    with (
++        output_csv.open(pred_mode, newline="", encoding="utf-8") as pred_handle,
++        audit_jsonl.open(audit_mode, encoding="utf-8") as audit_handle,
++        a1_log.open(log_mode, encoding="utf-8") as log_handle,
++    ):
+         safe_log_handle = RedactingFlushWriter(log_handle, log_secrets)
+         writer = csv.DictWriter(pred_handle, fieldnames=["assay", prediction_item_column, "rank"])
+         if pred_mode == "w":
+diff --git a/code/agent/gpu_runtime_env.py b/code/agent/gpu_runtime_env.py
+index aa2468b..0eaf6e7 100755
+--- a/code/agent/gpu_runtime_env.py
++++ b/code/agent/gpu_runtime_env.py
+@@ -44,7 +44,7 @@ def _clean_yaml_scalar(value: str) -> str:
+ 
+ def _parse_simple_yaml(path: Path) -> dict[tuple[str, str], Any]:
+     """Parse the scalar/list subset used by ProEnv's distributed.yml."""
+-    if not path.exists():
++    if not path.is_file():
+         return {}
+ 
+     parsed: dict[tuple[str, str], Any] = {}

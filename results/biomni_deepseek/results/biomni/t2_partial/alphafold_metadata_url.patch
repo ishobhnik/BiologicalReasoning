@@ -1,0 +1,48 @@
+--- database.py.original
++++ database.py.patched
+@@ -615,16 +615,39 @@
+                 output_dir = "."
+             os.makedirs(output_dir, exist_ok=True)
+ 
+-            # Generate standard AlphaFold filename
++            # Use the file URL advertised by AlphaFold metadata.
++            from urllib.parse import urlsplit
+             file_ext = file_format.lower()
+-            filename = f"AF-{uniprot_id}-F{model_number}-model_{model_version}.{file_ext}"
++            url_key = {"pdb": "pdbUrl", "cif": "cifUrl"}.get(file_ext)
++            if url_key is None:
++                raise ValueError("Supported structure formats: pdb, cif")
++            if endpoint != "prediction" or not isinstance(result, list):
++                raise ValueError("Structure downloads require prediction metadata")
++
++            fragment = f"-F{model_number}"
++            matches = [
++                entry for entry in result
++                if str(entry.get("modelEntityId", "")).endswith(fragment)
++            ]
++            if len(matches) != 1:
++                raise ValueError("Could not uniquely select the requested model fragment")
++
++            download_url = matches[0].get(url_key)
++            if not isinstance(download_url, str):
++                raise ValueError(f"Metadata does not provide {url_key}")
++
++            parsed_url = urlsplit(download_url)
++            if (parsed_url.scheme != "https"
++                    or parsed_url.netloc != "alphafold.ebi.ac.uk"):
++                raise ValueError("Unexpected AlphaFold download URL")
++
++            filename = os.path.basename(parsed_url.path)
++            if not filename:
++                raise ValueError("Metadata URL has no filename")
+             file_path = os.path.join(output_dir, filename)
+ 
+-            # Construct download URL
+-            download_url = f"https://alphafold.ebi.ac.uk/files/{filename}"
+-
+             # Download the file
+-            download_response = requests.get(download_url)
++            download_response = requests.get(download_url, timeout=60)
+             if download_response.status_code == 200:
+                 with open(file_path, "wb") as f:
+                     f.write(download_response.content)

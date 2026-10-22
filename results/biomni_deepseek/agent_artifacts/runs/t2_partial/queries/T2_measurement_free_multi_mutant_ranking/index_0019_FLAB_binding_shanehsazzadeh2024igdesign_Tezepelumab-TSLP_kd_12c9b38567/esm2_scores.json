@@ -1,0 +1,402 @@
+[
+  {
+    "candidate": "T31S+E104D",
+    "score": 1.6426437199115753
+  },
+  {
+    "candidate": "A99S+E104Y",
+    "score": 0.7738397121429443
+  },
+  {
+    "candidate": "D103Y+E104Y",
+    "score": 0.644403412938118
+  },
+  {
+    "candidate": "A99S+D103Y",
+    "score": 0.3169402480125427
+  },
+  {
+    "candidate": "A99S+E104W",
+    "score": 0.3003585934638977
+  },
+  {
+    "candidate": "S30R+A33G+E104D+E107D",
+    "score": 0.2590129040181637
+  },
+  {
+    "candidate": "T31S+Y32F+E104D",
+    "score": 0.05260226037353277
+  },
+  {
+    "candidate": "S30R+A33G+A99D+P100R+R101F+Y102D+D103V+E104A+Y105S+Y106G+E107S+A108S+V111F",
+    "score": 0.03938287869095802
+  },
+  {
+    "candidate": "S30R+A33G+E107D",
+    "score": -0.15843770280480385
+  },
+  {
+    "candidate": "D103Y+E104W",
+    "score": -0.16431424021720886
+  },
+  {
+    "candidate": "A99S+Y106W",
+    "score": -0.18736602365970612
+  },
+  {
+    "candidate": "E104D+Y106W",
+    "score": -0.2184656709432602
+  },
+  {
+    "candidate": "E104D+Y105A",
+    "score": -0.2785487622022629
+  },
+  {
+    "candidate": "T31S+Y32F",
+    "score": -0.30323962960392237
+  },
+  {
+    "candidate": "E104D+Y105L",
+    "score": -0.310033455491066
+  },
+  {
+    "candidate": "S30R+A33G+A99D+P100E+R101S+Y102T+D103G+E104D+E107Y+A108Y+F109M",
+    "score": -0.31714313104748726
+  },
+  {
+    "candidate": "S30R+A33G+A99S+E104D",
+    "score": -0.38447942212224007
+  },
+  {
+    "candidate": "E104D+Y106L",
+    "score": -0.5006238371133804
+  },
+  {
+    "candidate": "S30R+A33G+A99S+E104Y",
+    "score": -0.5120708979666233
+  },
+  {
+    "candidate": "E104W+Y106W",
+    "score": -0.5717797130346298
+  },
+  {
+    "candidate": "S30R+A33G+D103Y+E104Y",
+    "score": -0.6567288525402546
+  },
+  {
+    "candidate": "Y32F+D103Y+E104Y",
+    "score": -0.7081275815144181
+  },
+  {
+    "candidate": "Y32F+A99S+E104D",
+    "score": -0.7723662192001939
+  },
+  {
+    "candidate": "S30R+A33G+A99S",
+    "score": -0.815831009298563
+  },
+  {
+    "candidate": "Y32F+D103Y+E104D",
+    "score": -0.8502188855782151
+  },
+  {
+    "candidate": "Y32F+E104D",
+    "score": -0.963322096504271
+  },
+  {
+    "candidate": "S30R+A33G+A99S+E104W",
+    "score": -0.9637012518942356
+  },
+  {
+    "candidate": "S30R+A33G+A99S+E104D+Y106W",
+    "score": -0.9852564372122288
+  },
+  {
+    "candidate": "S30R+A33G+E104T",
+    "score": -1.0395909436047077
+  },
+  {
+    "candidate": "S30R+A33G+E104Y+Y105E",
+    "score": -1.0603404678404331
+  },
+  {
+    "candidate": "S30R+A33G+A99S+E104Y+Y106W",
+    "score": -1.1374283619225025
+  },
+  {
+    "candidate": "Y32F+A99S",
+    "score": -1.1392772430554032
+  },
+  {
+    "candidate": "Y32F+A99S+E104W",
+    "score": -1.1548973256722093
+  },
+  {
+    "candidate": "Y32F+A99S+D103Y",
+    "score": -1.1576653653755784
+  },
+  {
+    "candidate": "S30R+A33G+A99S+D103Y+E104W",
+    "score": -1.1681743897497654
+  },
+  {
+    "candidate": "S30R+A33G+A97V+A99G+P100S+R101I+Y102T+D103W+E104P+Y105T+Y106E+E107Y+A108Y+F109L+V111Y",
+    "score": -1.180912279523909
+  },
+  {
+    "candidate": "S30R+A33G+A99S+D103Y+E104D+Y106W",
+    "score": -1.193027202039957
+  },
+  {
+    "candidate": "S30R+A33G+E104D+Y105R",
+    "score": -1.194143433123827
+  },
+  {
+    "candidate": "Y32F+E104D+Y105D",
+    "score": -1.215888568200171
+  },
+  {
+    "candidate": "S30R+A33G+E104W",
+    "score": -1.256066057831049
+  },
+  {
+    "candidate": "Y32F+S56G",
+    "score": -1.2846189895644784
+  },
+  {
+    "candidate": "S30R+A33G+A99S+E104D+Y106L",
+    "score": -1.2862275280058384
+  },
+  {
+    "candidate": "Y32F+D103Y",
+    "score": -1.2918935352936387
+  },
+  {
+    "candidate": "S30R+A33G+E104D+Y105A",
+    "score": -1.3180642314255238
+  },
+  {
+    "candidate": "Y32F+E104W+Y105D",
+    "score": -1.3429758632555604
+  },
+  {
+    "candidate": "Y32F+A99S+E104D+Y106W",
+    "score": -1.347838588990271
+  },
+  {
+    "candidate": "S30R+A33G+A99S+Y106W",
+    "score": -1.3593631274998188
+  },
+  {
+    "candidate": "S30R+A33G+E104D+Y105L",
+    "score": -1.3730633147060871
+  },
+  {
+    "candidate": "Y32F+E104D+Y105R",
+    "score": -1.387631886638701
+  },
+  {
+    "candidate": "S30R+A33G+D103Y+E104D+Y105A",
+    "score": -1.3964904733002186
+  },
+  {
+    "candidate": "S30R+A33G+E104Y+Y106W",
+    "score": -1.406530249863863
+  },
+  {
+    "candidate": "S30R+A33G+E104F",
+    "score": -1.444278959184885
+  },
+  {
+    "candidate": "S30R+A33G+A99S+E104W+Y106W",
+    "score": -1.449450347572565
+  },
+  {
+    "candidate": "Y32F+D103Y+E104W",
+    "score": -1.4698101812973619
+  },
+  {
+    "candidate": "S30R+A33G+Y105H",
+    "score": -1.480097446590662
+  },
+  {
+    "candidate": "S30R+A33G+E104D+Y105D+Y106W",
+    "score": -1.494581874459982
+  },
+  {
+    "candidate": "S30R+A33G+R98N+A99L+P100K+R101D+Y102S+D103R+E104Y+Y105S+Y106G+E107S+A108Y+F109Y+V111Y",
+    "score": -1.4997467063367367
+  },
+  {
+    "candidate": "Y32F+Y105D",
+    "score": -1.5004181945696473
+  },
+  {
+    "candidate": "S30R+A33G+E104W+Y105E",
+    "score": -1.504725243896246
+  },
+  {
+    "candidate": "S30R+A33G+E104D+Y106L",
+    "score": -1.5477134175598621
+  },
+  {
+    "candidate": "Y32F+E104D+Y105A",
+    "score": -1.5525495195761323
+  },
+  {
+    "candidate": "Y32F+A99S+E104D+Y106L",
+    "score": -1.5796442413702607
+  },
+  {
+    "candidate": "S30R+A33G+Y105A",
+    "score": -1.634296242147684
+  },
+  {
+    "candidate": "S30R+A33G+E104Y+Y106L",
+    "score": -1.6418636627495289
+  },
+  {
+    "candidate": "S30R+A33G+Y106W",
+    "score": -1.6523978151381016
+  },
+  {
+    "candidate": "S30R+A33G+E104D+Y105R+Y106W",
+    "score": -1.653227362781763
+  },
+  {
+    "candidate": "Y32F+A99S+Y106W",
+    "score": -1.6555061722174287
+  },
+  {
+    "candidate": "S30R+A33G+A99P+R101Y+D103Y+E104G+Y105T+Y106T+E107Y+A108Y+V111Y",
+    "score": -1.696619663387537
+  },
+  {
+    "candidate": "Y32F+Y105H",
+    "score": -1.6976818228140473
+  },
+  {
+    "candidate": "Y32F+E104Y+Y106L",
+    "score": -1.7063302481546998
+  },
+  {
+    "candidate": "S30R+A33G+E104W+Y105T",
+    "score": -1.7107085026800632
+  },
+  {
+    "candidate": "S30R+A33G+D103Y+E104D+Y106L",
+    "score": -1.718249637633562
+  },
+  {
+    "candidate": "S30R+A33G+Y105E",
+    "score": -1.72952314093709
+  },
+  {
+    "candidate": "Y32F+A99S+Y106L",
+    "score": -1.730490037240088
+  },
+  {
+    "candidate": "S30R+A33G+Y106L",
+    "score": -1.7539687044918537
+  },
+  {
+    "candidate": "Y32F+Y105R",
+    "score": -1.7573121571913362
+  },
+  {
+    "candidate": "Y32F+E104D+Y105E",
+    "score": -1.8204518342390656
+  },
+  {
+    "candidate": "Y32F+Y105A",
+    "score": -1.8254611873999238
+  },
+  {
+    "candidate": "S30R+A33G+E104W+Y105L",
+    "score": -1.8339994587004185
+  },
+  {
+    "candidate": "S30R+A33G+E104D+Y105L+Y106W",
+    "score": -1.8453733064234257
+  },
+  {
+    "candidate": "Y32F+D103Y+E104D+Y106L",
+    "score": -1.8487204844132066
+  },
+  {
+    "candidate": "S30R+A33G+Y105T+Y106W",
+    "score": -1.883299421519041
+  },
+  {
+    "candidate": "Y32F+Y106W",
+    "score": -1.8881970727816224
+  },
+  {
+    "candidate": "S30R+A33G+D103Y+Y106W",
+    "score": -1.88917750492692
+  },
+  {
+    "candidate": "Y32F+Y106L",
+    "score": -1.9336421573534608
+  },
+  {
+    "candidate": "S30R+A33G+Y105H+Y106W",
+    "score": -1.9560779072344303
+  },
+  {
+    "candidate": "Y32F+Y105E",
+    "score": -1.9832437420263886
+  },
+  {
+    "candidate": "S30R+A33G+A99E+R101P+Y102L+D103F+E104Y+Y105S+Y106S+E107W+A108S+F109L+V111N",
+    "score": -1.983396504074335
+  },
+  {
+    "candidate": "S30R+A33G+D103Y+Y106L",
+    "score": -1.9920734949409962
+  },
+  {
+    "candidate": "Y32F+D103Y+Y106W",
+    "score": -2.0055474126711488
+  },
+  {
+    "candidate": "S30R+A33G+E104Y+Y106V",
+    "score": -2.0207820422947407
+  },
+  {
+    "candidate": "S30R+A33G+Y105R+Y106W",
+    "score": -2.052845288068056
+  },
+  {
+    "candidate": "Y32F+E104W+Y106L",
+    "score": -2.0607373202219605
+  },
+  {
+    "candidate": "Y32F+Y105D+Y106W",
+    "score": -2.0722541445866227
+  },
+  {
+    "candidate": "Y32F+D103Y+E104W+Y106W",
+    "score": -2.1048475289717317
+  },
+  {
+    "candidate": "Y32F+Y106V",
+    "score": -2.2128309095278382
+  },
+  {
+    "candidate": "S30R+A33G+R101Q+Y102W+D103E+E104L+Y105V+Y106H+V111I",
+    "score": -2.507197428494692
+  },
+  {
+    "candidate": "S30R+A33G+A99G+R101F+Y102S+D103R+E104Y+Y105D+E107F+F109M+V111N",
+    "score": -3.1641259975731373
+  },
+  {
+    "candidate": "S30R+A33G+A97T+A99D+P100G+R101G+Y102L+D103L+E104F+Y105A+E107Y+F109M+V111Y",
+    "score": -3.465073191560805
+  },
+  {
+    "candidate": "S30R+A33G+A97N+R98A+P100I+Y102T+D103T+E104V+Y105R+Y106T+E107S+F109Q+D110E+V111Y",
+    "score": -5.1220942521467805
+  }
+]
