@@ -1,0 +1,47 @@
+{
+  "python": "/data1/home/nitinvetcha/miniconda3/envs/pfarena-agent/bin/python",
+  "imports": {
+    "PyPDF2": "ok",
+    "bs4": "ok",
+    "googlesearch": "ok",
+    "pymed": "ok",
+    "arxiv": "ok",
+    "torch": "ok",
+    "transformers": "ok",
+    "esm": "ok",
+    "langchain_openai": "ok",
+    "biomni.agent": "ok",
+    "biomni.tool.literature": "ok",
+    "biomni.tool.database": "ok"
+  },
+  "model_paths": {
+    "BIOMNI_ESM2_MODEL_PATH": {
+      "path": "/data1/home/nitinvetcha/PFArena/work/models/esm2_t33_650M_UR50D",
+      "nonempty_directory": true
+    },
+    "BIOMNI_ESM1V_MODEL_DIR": {
+      "path": null,
+      "nonempty_directory": false
+    }
+  },
+  "warnings": [
+    "Optional ESM1v model is unavailable. The runner can proceed, but ESM1v-specific tools may fail; this capability is not silently substituted with ESM2.",
+    "The earlier SCOPData error came from generated code importing a legacy Biopython module, not a missing package. Installing more tools will not fix that code; no compatibility shim or downgrade is applied.",
+    "Model-path checks confirm directory existence, not checkpoint compatibility or a successful GPU forward pass.",
+    "Remote disorder-service reachability and tool return-type/keyword errors are not fixed by package installation."
+  ],
+  "blocking_issues": [],
+  "thinking_verified": true,
+  "legacy_structural_compatibility": "Bio.Data.SCOPData unavailable",
+  "cuda_available": true,
+  "cuda_device_count": 1,
+  "api_smoke": {
+    "model": "deepseek-ai/DeepSeek-V4-Pro",
+    "finish_reason": "stop",
+    "reasoning_field_nonempty": true,
+    "reasoning_tokens": 106,
+    "answer_correct": true,
+    "trace": "/data1/home/nitinvetcha/PFArena/results/biomni/t2_thinking_20261022_213632_pid1391388/preflight.api_smoke.jsonl"
+  },
+  "ready": true
+}

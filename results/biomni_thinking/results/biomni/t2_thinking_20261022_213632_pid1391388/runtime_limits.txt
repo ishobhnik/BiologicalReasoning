@@ -1,0 +1,1 @@
+Configured request timeout: 600 seconds; retries: 0; query timeout: 1800 seconds; query count: 74
