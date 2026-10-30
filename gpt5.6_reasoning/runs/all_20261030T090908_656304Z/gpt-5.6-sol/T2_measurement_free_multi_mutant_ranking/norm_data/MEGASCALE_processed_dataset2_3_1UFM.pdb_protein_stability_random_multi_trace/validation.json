@@ -1,0 +1,17 @@
+{
+  "valid": true,
+  "diagnostic_only": true,
+  "errors": [],
+  "ranking_valid": true,
+  "explanations_valid": true,
+  "explanation_scope": "top10",
+  "expected_assessment_count": 10,
+  "num_candidates": 100,
+  "ranking_duplicates": {},
+  "ranking_missing": [],
+  "ranking_unknown": [],
+  "assessment_duplicates": {},
+  "assessment_missing": [],
+  "assessment_unknown": [],
+  "ranking_matches_input_order": false
+}

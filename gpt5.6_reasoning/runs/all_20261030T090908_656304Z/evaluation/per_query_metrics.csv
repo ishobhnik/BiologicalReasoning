@@ -1,0 +1,11 @@
+assay,num_ground_truth_mutants,raw_ground_truth_rows,invalid_ground_truth_score_rows,invalid_ground_truth_mutant_rows,duplicate_ground_truth_mutants_collapsed,num_predictions,num_selected,num_unique_legal_selected,num_illegal_predictions,num_duplicate_predictions,illegal_predictions_within_budget,duplicate_predictions_within_budget,spearman,NDCG,NMS@5,Recall@5,pdb,baseline_recall_at_5,baseline_spearman
+MEGASCALE_processed_dataset2_3_1CSQ.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.6267146714671469,0.9616247999861787,0.9723839245412431,0.6,1CSQ,0.4,0.634863486348635
+MEGASCALE_processed_dataset2_3_1F0M.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.5472547254725474,0.9173299317799612,0.8703553182157546,0.4,1F0M,0.6,0.6067686768676869
+MEGASCALE_processed_dataset2_3_1O6X.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.6866726672667268,0.9457148274921091,0.9370103001798488,0.4,1O6X,0.4,0.7330333033303331
+MEGASCALE_processed_dataset2_3_1QKH.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.06112211221122113,0.8119522752215289,0.697770772555057,0.0,1QKH,0.0,0.0863966396639664
+MEGASCALE_processed_dataset2_3_1UFM.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.02983498349834984,0.8752209326484615,1.0,0.2,1UFM,0.0,0.49989798979898
+MEGASCALE_processed_dataset2_3_2JN4.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.34298229822982307,0.9268691494785787,0.8155904257499006,0.0,2JN4,0.0,0.2582178217821783
+MEGASCALE_processed_dataset2_3_2K5N.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.2123852385238524,0.855234296299553,0.9194487434020551,0.4,2K5N,0.6,0.11680768076807682
+MEGASCALE_processed_dataset2_3_2KXD.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.287956795679568,0.8996998671998384,0.5608036759188185,0.2,2KXD,0.0,0.4986018601860187
+MEGASCALE_processed_dataset2_3_2LSS.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.49389738973897396,0.9572192232157017,0.9894724658493878,0.2,2LSS,0.0,0.4780798079807982
+MEGASCALE_processed_dataset2_3_2M0X.pdb_protein_stability_random_multi,100,100,0,0,0,100,5,5,0,0,0,0,0.7576837683768378,0.9866954829463147,1.0,0.4,2M0X,0.6,0.7563516351635164

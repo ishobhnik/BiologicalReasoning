@@ -1,0 +1,1156 @@
+[
+  {
+    "pdb": "1CSQ",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 13361,
+    "reasoning_tokens": 9567,
+    "prompt_tokens": 2074,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 133.8130000000001,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "V28I+V63A",
+        "named_alternatives": [
+          "V28C+V63L"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V28C+V63L",
+        "named_alternatives": [
+          "V28I+V63I"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V28I+V63I",
+        "named_alternatives": [
+          "V28L+V63I"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V28L+V63I",
+        "named_alternatives": [
+          "V28L+V63L"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V28L+V63L",
+        "named_alternatives": [
+          "V28I+V63M"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V28I+V63M",
+        "named_alternatives": [
+          "V28A+V63M"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V28A+V63M",
+        "named_alternatives": [
+          "V28L+V63T"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V28L+V63T",
+        "named_alternatives": [
+          "V28A+V63F"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V28A+V63F",
+        "named_alternatives": [
+          "V28L+V63S"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V28L+V63S",
+        "named_alternatives": [
+          "V28M+V63F"
+        ],
+        "rank_distances": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "pdb": "1F0M",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 13785,
+    "reasoning_tokens": 9727,
+    "prompt_tokens": 2074,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 131.28099999999995,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "Y17F+H50F",
+        "named_alternatives": [
+          "F26L+M35L"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "F26L+M35L",
+        "named_alternatives": [
+          "F26L+M35I"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "F26L+M35I",
+        "named_alternatives": [
+          "F26L+M35L"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "F26Y+M35H",
+        "named_alternatives": [
+          "F26H+M35L"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "F26H+M35L",
+        "named_alternatives": [
+          "F26Y+M35H"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "Y17Q+H50Y",
+        "named_alternatives": [
+          "F26W+M35A"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "F26W+M35A",
+        "named_alternatives": [
+          "F26C+M35W"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "F26C+M35W",
+        "named_alternatives": [
+          "F26W+M35A"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "Y17L+H50W",
+        "named_alternatives": [
+          "F26T+M35F"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "F26T+M35F",
+        "named_alternatives": [
+          "Y17N+H50F"
+        ],
+        "rank_distances": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "pdb": "1O6X",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 13423,
+    "reasoning_tokens": 9428,
+    "prompt_tokens": 2075,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 123.76500000000033,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "E60Q+Y66F",
+        "named_alternatives": [
+          "V47L+V55M"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V47L+V55M",
+        "named_alternatives": [
+          "E60Q+Y66F",
+          "E60H+Y66F"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "E60H+Y66F",
+        "named_alternatives": [
+          "V47L+V55M",
+          "V47L+V55A"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V47L+V55A",
+        "named_alternatives": [
+          "E60H+Y66F",
+          "V47C+V55L"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V47C+V55L",
+        "named_alternatives": [
+          "V47L+V55A",
+          "V47M+V55C"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V47M+V55C",
+        "named_alternatives": [
+          "V47C+V55L",
+          "E60N+Y66W"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "E60N+Y66W",
+        "named_alternatives": [
+          "V47M+V55C",
+          "V47Y+V55L"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V47Y+V55L",
+        "named_alternatives": [
+          "E60N+Y66W",
+          "E60Q+Y66H"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "E60Q+Y66H",
+        "named_alternatives": [
+          "V47Y+V55L",
+          "V47Y+V55M"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V47Y+V55M",
+        "named_alternatives": [
+          "E60Q+Y66H",
+          "V47I+V55W"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "pdb": "1QKH",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 13379,
+    "reasoning_tokens": 9407,
+    "prompt_tokens": 2077,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 127.17200000000003,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "D4E+S30A",
+        "named_alternatives": [
+          "D4N+S30A"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "D4N+S30A",
+        "named_alternatives": [
+          "D4E+S30A",
+          "S27T+S30G"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "S27T+S30G",
+        "named_alternatives": [
+          "S27E+S30A"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "S27E+S30A",
+        "named_alternatives": [
+          "S27T+S30G"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "D4N+S30G",
+        "named_alternatives": [
+          "S27E+S30A",
+          "D4Q+S30Q"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "D4Q+S30Q",
+        "named_alternatives": [
+          "D4N+S30G",
+          "S27V+S30T"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "S27V+S30T",
+        "named_alternatives": [
+          "S27I+S30A"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "S27I+S30A",
+        "named_alternatives": [
+          "S27V+S30T",
+          "S27A+S30D"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "S27A+S30D",
+        "named_alternatives": [
+          "S27A+S30H"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "S27A+S30H",
+        "named_alternatives": [
+          "S27A+S30D",
+          "D4H+S30A"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "pdb": "1UFM",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 14680,
+    "reasoning_tokens": 10725,
+    "prompt_tokens": 2074,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 148.64000000000033,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "E14Q+E53D",
+        "named_alternatives": [
+          "Q49H+E53Q"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "Q49H+E53Q",
+        "named_alternatives": [
+          "Q49D+E53Q"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "Q49D+E53Q",
+        "named_alternatives": [
+          "E14D+Q49K"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "E14D+Q49K",
+        "named_alternatives": [
+          "E14D+E53G"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "E14D+E53G",
+        "named_alternatives": [
+          "E14N+R55K"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "E14N+R55K",
+        "named_alternatives": [
+          "E14T+R55K"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "E14T+R55K",
+        "named_alternatives": [
+          "E53A+R55H"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "E53A+R55H",
+        "named_alternatives": [
+          "E53N+R55T"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "E53N+R55T",
+        "named_alternatives": [
+          "E14A+R55N"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "E14A+R55N",
+        "named_alternatives": [
+          "Q49M+E53N"
+        ],
+        "rank_distances": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "pdb": "2JN4",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 11568,
+    "reasoning_tokens": 7681,
+    "prompt_tokens": 2050,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 116.96900000000005,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "W34F+M51L",
+        "named_alternatives": [
+          "W34I+M51L"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "W34I+M51L",
+        "named_alternatives": [
+          "W34F+M51L"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "T8D+S13T",
+        "named_alternatives": [
+          "T8S+S13D"
+        ],
+        "rank_distances": [
+          3
+        ]
+      },
+      {
+        "mutant": "Y15V+D20N",
+        "named_alternatives": [
+          "T39Q+Q45N"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "T39Q+Q45N",
+        "named_alternatives": [
+          "T39M+Q45N"
+        ],
+        "rank_distances": [
+          3
+        ]
+      },
+      {
+        "mutant": "T8S+S13D",
+        "named_alternatives": [
+          "T8D+S13T",
+          "T8Q+S13H"
+        ],
+        "rank_distances": [
+          3,
+          1
+        ]
+      },
+      {
+        "mutant": "T8Q+S13H",
+        "named_alternatives": [
+          "T8S+S13D"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "T39M+Q45N",
+        "named_alternatives": [
+          "T39Q+Q45N",
+          "T39M+Q45T"
+        ],
+        "rank_distances": [
+          3,
+          4
+        ]
+      },
+      {
+        "mutant": "W34F+M51C",
+        "named_alternatives": [
+          "W34V+M51W"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "W34V+M51W",
+        "named_alternatives": [
+          "W34F+M51C",
+          "W34F+M51S"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "pdb": "2K5N",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 11522,
+    "reasoning_tokens": 7572,
+    "prompt_tokens": 2079,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 114.20300000000043,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "D21E+N23S",
+        "named_alternatives": [
+          "F16Y+H30Q"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "F16Y+H30Q",
+        "named_alternatives": [
+          "D21E+N23S"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "N53G+S58T",
+        "named_alternatives": [
+          "D21S+N23Q"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "D21S+N23Q",
+        "named_alternatives": [
+          "N53G+S58T",
+          "N53A+S58G"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "N53A+S58G",
+        "named_alternatives": [
+          "D21S+N23Q",
+          "N53K+S58N"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "N53K+S58N",
+        "named_alternatives": [
+          "N53A+S58G",
+          "N53H+S58A"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "N53H+S58A",
+        "named_alternatives": [
+          "N53K+S58N",
+          "N53Q+S58V"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "N53Q+S58V",
+        "named_alternatives": [
+          "N53H+S58A",
+          "N23V+R27K"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "N23V+R27K",
+        "named_alternatives": [
+          "N53Q+S58V",
+          "D21A+N23Q"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "D21A+N23Q",
+        "named_alternatives": [
+          "N23V+R27K",
+          "N53V+S58I"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "pdb": "2KXD",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 14332,
+    "reasoning_tokens": 10240,
+    "prompt_tokens": 2076,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 154.0,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "E37D+Q42T",
+        "named_alternatives": [
+          "E37N+Q42E"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "E37N+Q42E",
+        "named_alternatives": [
+          "E37D+Q42T",
+          "W33Y+F44I"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "W33Y+F44I",
+        "named_alternatives": [
+          "E37S+Q42E",
+          "W33Y+F44H"
+        ],
+        "rank_distances": [
+          1,
+          6
+        ]
+      },
+      {
+        "mutant": "E37S+Q42E",
+        "named_alternatives": [
+          "E37N+Q42E",
+          "E37S+Q42N"
+        ],
+        "rank_distances": [
+          2,
+          1
+        ]
+      },
+      {
+        "mutant": "E37S+Q42N",
+        "named_alternatives": [
+          "E37T+Q42N"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "E37T+Q42N",
+        "named_alternatives": [
+          "E37S+Q42N",
+          "E37N+Q42T"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "E37N+Q42T",
+        "named_alternatives": [
+          "E37T+Q42N",
+          "E37A+Q42E"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "E37A+Q42E",
+        "named_alternatives": [
+          "E37N+Q42T",
+          "W33Y+F44H"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "W33Y+F44H",
+        "named_alternatives": [
+          "W33Y+F44I",
+          "E37D+Q42M"
+        ],
+        "rank_distances": [
+          6,
+          1
+        ]
+      },
+      {
+        "mutant": "E37D+Q42M",
+        "named_alternatives": [
+          "W33Y+F44H",
+          "E37G+Q42E"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "pdb": "2LSS",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 13958,
+    "reasoning_tokens": 10019,
+    "prompt_tokens": 2082,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 142.6869999999999,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "D53E+N65A",
+        "named_alternatives": [
+          "D53E+N65D"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "D53E+N65D",
+        "named_alternatives": [
+          "D53E+N65A"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "D53Q+N65A",
+        "named_alternatives": [
+          "D53Q+N65E"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "D53Q+N65E",
+        "named_alternatives": [
+          "D53N+N65D"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "D53N+N65D",
+        "named_alternatives": [
+          "D53Q+N65E"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "D53E+N65C",
+        "named_alternatives": [
+          "D53N+N65D",
+          "D53T+N65A"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "D53T+N65A",
+        "named_alternatives": [
+          "D53E+N65C",
+          "D53S+N65S"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "D53S+N65S",
+        "named_alternatives": [
+          "D53S+N65E"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "D53S+N65E",
+        "named_alternatives": [
+          "D53S+N65S",
+          "D53A+N65E"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "D53A+N65E",
+        "named_alternatives": [
+          "D53S+N65E",
+          "D53E+N65R"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "pdb": "2M0X",
+    "valid": true,
+    "finish_reason": "stop",
+    "ranking_matches_input_order": false,
+    "assessments_match_top10": true,
+    "assessment_count": 10,
+    "completion_tokens": 12182,
+    "reasoning_tokens": 8235,
+    "prompt_tokens": 2074,
+    "completion_limit": 24576,
+    "reasoning_effort": "high",
+    "elapsed_seconds": 128.79700000000048,
+    "explicit_comparison_count": 10,
+    "comparison_references": [
+      {
+        "mutant": "V5L+I69V",
+        "named_alternatives": [
+          "V5F+I69M"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V5F+I69M",
+        "named_alternatives": [
+          "V5I+I69F"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V5I+I69F",
+        "named_alternatives": [
+          "V5F+I69M",
+          "V5M+I69F"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V5M+I69F",
+        "named_alternatives": [
+          "V5I+I69F",
+          "V5C+I69V"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V5C+I69V",
+        "named_alternatives": [
+          "V5I+I69C"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V5I+I69C",
+        "named_alternatives": [
+          "V5L+I69C"
+        ],
+        "rank_distances": [
+          1
+        ]
+      },
+      {
+        "mutant": "V5L+I69C",
+        "named_alternatives": [
+          "V5I+I69C",
+          "V5M+I69C"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V5M+I69C",
+        "named_alternatives": [
+          "V5L+I69C",
+          "V5Y+I69M"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V5Y+I69M",
+        "named_alternatives": [
+          "V5M+I69C",
+          "V5F+I69Y"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      },
+      {
+        "mutant": "V5F+I69Y",
+        "named_alternatives": [
+          "V5Y+I69M",
+          "V5I+I69W"
+        ],
+        "rank_distances": [
+          1,
+          1
+        ]
+      }
+    ]
+  }
+]

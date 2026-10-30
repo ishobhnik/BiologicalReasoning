@@ -1,0 +1,23 @@
+{
+  "finished_at": "2026-10-30T09:22:21.087685+00:00",
+  "elapsed_seconds": 128.79700000000048,
+  "model": "gpt-5.6-sol",
+  "response_id": "chatcmpl-Eed4P278MXCnqsr684vbehKcuuQtK",
+  "request_id": "req_897af2ae6daa4cfe9d4980660b6e9d4c",
+  "usage": {
+    "completion_tokens": 12182,
+    "prompt_tokens": 2074,
+    "total_tokens": 14256,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 8235,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2071,
+      "cached_tokens": 0
+    }
+  }
+}
