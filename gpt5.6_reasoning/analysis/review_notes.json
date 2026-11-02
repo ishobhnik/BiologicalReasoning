@@ -1,0 +1,52 @@
+{
+  "1CSQ": {
+    "strength": "The model grounds its hydrophobicity prior in V26-F27-V28-H29-F30 and distinguishes local sequence observations from a hypothetical 28\u201363 contact. Conservative I/A and C/L pairs are predicted first/second and experimentally third/second. Its caveats describe a concrete structural test rather than simply saying more data are needed.",
+    "gap": "V28A+V63F is predicted ninth but experimentally 63rd. A balanced small/large pair does not necessarily compensate. The experimental winner V28F+V63M is predicted 13th and has no individual explanation. Fine I/L branching preferences rely on unprovided rotamers.",
+    "verdict": "Useful coarse conservative-chemistry ranking; weaker support for fine order and size compensation."
+  },
+  "1F0M": {
+    "strength": "F26L+M35L and F26L+M35I are predicted second/third and experimentally second/fifth. Their independent conservative substitutions require fewer mechanistic assumptions than a specific contact-based rescue. The model acknowledges lost hydrogen bonds and histidine protonation.",
+    "gap": "Y17Q+H50Y is predicted sixth but experimentally 40th: retaining total aromatic content cannot establish replacement of a lost position-specific interaction. F26W+M35L is experimentally first but predicted 19th. The F26T+M35F explanation explicitly assumes aromatic relocation without supporting geometry.",
+    "verdict": "Independent chemical conservatism works for some pairs; aromatic relocation is an unresolved ranking rationale."
+  },
+  "1O6X": {
+    "strength": "The model contrasts the polar E60 neighborhood with the hydrophobic-rich Y66 segment. E60Q+Y66F and E60H+Y66F are in both predicted and experimental top five. It recognizes H60 protonation and qualifies potential packing effects.",
+    "gap": "The experimental leaders V47L+V55Q and E60M+Y66F are predicted 23rd and 18th. Keeping the original broad chemical class is therefore insufficient. V47Y+V55M is predicted tenth but experimentally 41st. The preference for maintaining hydrophobicity at V55 is not based on established exposure.",
+    "verdict": "Some sequence-context specificity, but incomplete discrimination of where nonconservative substitutions outperform native-like chemistry."
+  },
+  "1QKH": {
+    "strength": "The S27T+S30G explanation allows glycine to help a strained turn instead of calling it universally harmful. Proposed E27 or D30 interactions with nearby arginines are explicitly conditional.",
+    "gap": "Neither the predicted top five nor top ten contains an experimental top-five candidate. D4E+S30A and D4N+S30A are experimentally 39th/59th. The experimental winner D4P+S27C is predicted 85th and has no individual explanation. Relief of the D4/D5 neighborhood is called a nonadditive local effect, but that alone does not establish coupling between D4N and S30A.",
+    "verdict": "Chemically plausible caution is not enough to identify the experimentally important substitutions in this assay."
+  },
+  "1UFM": {
+    "strength": "Q49D+E53Q is predicted third and experimentally first. The explanation distinguishes preserved net charge from unchanged site-specific electrostatics, and qualifies the possible i/i+4 helix interpretation. The E53G explanation correctly recognizes the sequence-level GG motif and its possible turn/helix alternatives.",
+    "gap": "E14Q+E53D is predicted first but experimentally 44th; E14D+Q49K and E14D+E53G are predicted fourth/fifth but experimentally 86th/89th. Several strong hydrophobic combinations are ranked 80th or worse, including E14L+R55Y, experimentally second and predicted 85th. No individual reasons are available for those misses.",
+    "verdict": "One excellent charge-relocation selection coexists with large failures of conservative/polar prioritization."
+  },
+  "2JN4": {
+    "strength": "W34F versus W34I and Q45N versus more disruptive substitutions are intelligible chemical contrasts. The text explicitly allows hydrophobic environments or changed backbone geometry to reverse the preference.",
+    "gap": "The first two predictions are experimentally 37th/76th. T39Q+Q45N is favored for preserving polarity but is experimentally 74th; the experimental winner T39V+Q45I is predicted 19th. The top ten contains no experimental top-five candidate. These outcomes expose missing site-environment information, not a universal rule that glutamine is unfavorable.",
+    "verdict": "Aromatic and polarity conservation produce plausible narratives but miss the experimental top of the pool."
+  },
+  "2K5N": {
+    "strength": "F16Y+H30Q and N53G+S58T are predicted second/third and experimentally fourth/third. Glycine is discussed conditionally using the local sequence, while charged/ionizable groups are treated as pH- and exposure-dependent.",
+    "gap": "D21E+N23S is predicted first but experimentally 92nd. N23V+R27K is predicted ninth but experimentally 97th: conservative R27K does not establish rescue of N23V. The experimental winner F16Y+H30D is predicted 22nd, and the experimental fifth N53W+S58G is predicted 58th. Their mechanisms are not explained individually.",
+    "verdict": "Recognizes some good candidates, but chemical conservatism is overused as evidence for exact prioritization."
+  },
+  "2KXD": {
+    "strength": "E37S+Q42E and E37A+Q42E are predicted fourth/eighth and experimentally fifth/second. The model distinguishes relocation of a charge from preservation of its native location.",
+    "gap": "E37D+Q42T is predicted first but experimentally 48th. The experimental winner E37M+Q42I is predicted 40th, while two further E37M combinations are experimentally top five and predicted 35th/80th. W33Y+F44I and W33Y+F44H are experimentally 60th/61st despite top-ten placement.",
+    "verdict": "Some successful charge-relocation hypotheses, but excessive trust in native acidic/aromatic character."
+  },
+  "2LSS": {
+    "strength": "D53N+N65D is predicted fifth and experimentally second. The text distinguishes reciprocal amide/carboxylate composition from proven compensation, and labels the possible E65-K69 i/i+4 interaction as conditional.",
+    "gap": "D53E+N65A and D53E+N65D are predicted first/second but experimentally 51st/74th. The winner D53N+N65H is predicted 14th, without an individual explanation. Ala/helix propensity and acidic preservation are used without an assigned backbone structure. Avoiding acidic groups near basic residues requires clearer geometry-specific justification, since favorable and unfavorable arrangements are both possible.",
+    "verdict": "A valid reciprocal-charge hit does not validate the neighboring helix/charge-preservation ordering."
+  },
+  "2M0X": {
+    "strength": "V5L+I69V is predicted first and experimentally second; V5I+I69F is experimentally first and predicted third. The explanation explicitly distinguishes sequence adjacency of aromatic residues from physical contact. Shared I69F comparisons isolate a useful I5-versus-M5 chemical contrast.",
+    "gap": "V5M+I69C is predicted eighth but experimentally 18th. The experimental fifth V5I+I69D is predicted 43rd, challenging broad charge penalties at the native hydrophobic site. Only four of ten distinct named pairs have correct experimental order despite global Spearman 0.7577.",
+    "verdict": "Strong global discrimination and chemically specific caveats, but local fine ordering and nonconservative hits remain unresolved."
+  }
+}
