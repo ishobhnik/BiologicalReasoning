@@ -1,0 +1,72 @@
+{
+  "assays": [
+    {
+      "DMS_filename": "norm_data/MEGASCALE_processed_dataset2_3_1CSQ.pdb_protein_stability_random_multi.csv",
+      "assay_id": "MEGASCALE_processed_dataset2_3_1CSQ.pdb_protein_stability",
+      "assay_modality": "stability_assay",
+      "candidate_count": 100,
+      "fitness_subtype": "folding_stability_deltaG_deltaDeltaG",
+      "fitness_type": "stability",
+      "primary_task_class": "stability",
+      "readout_subclass": "folding_free_energy_stability_readout",
+      "sequence_length": "67.0",
+      "source_dataset": "MegaScale",
+      "uniprot_id": "P32081"
+    },
+    {
+      "DMS_filename": "norm_data/MEGASCALE_processed_dataset2_3_1F0M.pdb_protein_stability_random_multi.csv",
+      "assay_id": "MEGASCALE_processed_dataset2_3_1F0M.pdb_protein_stability",
+      "assay_modality": "stability_assay",
+      "candidate_count": 100,
+      "fitness_subtype": "folding_stability_deltaG_deltaDeltaG",
+      "fitness_type": "stability",
+      "primary_task_class": "stability",
+      "readout_subclass": "folding_free_energy_stability_readout",
+      "sequence_length": "66.0",
+      "source_dataset": "MegaScale",
+      "uniprot_id": "P29323"
+    },
+    {
+      "DMS_filename": "norm_data/MEGASCALE_processed_dataset2_3_1O6X.pdb_protein_stability_random_multi.csv",
+      "assay_id": "MEGASCALE_processed_dataset2_3_1O6X.pdb_protein_stability",
+      "assay_modality": "stability_assay",
+      "candidate_count": 100,
+      "fitness_subtype": "folding_stability_deltaG_deltaDeltaG",
+      "fitness_type": "stability",
+      "primary_task_class": "stability",
+      "readout_subclass": "folding_free_energy_stability_readout",
+      "sequence_length": "72.0",
+      "source_dataset": "MegaScale",
+      "uniprot_id": "P48052"
+    },
+    {
+      "DMS_filename": "norm_data/MEGASCALE_processed_dataset2_3_1PSE.pdb_protein_stability_random_multi.csv",
+      "assay_id": "MEGASCALE_processed_dataset2_3_1PSE.pdb_protein_stability",
+      "assay_modality": "stability_assay",
+      "candidate_count": 100,
+      "fitness_subtype": "folding_stability_deltaG_deltaDeltaG",
+      "fitness_type": "stability",
+      "primary_task_class": "stability",
+      "readout_subclass": "folding_free_energy_stability_readout",
+      "sequence_length": "68.0",
+      "source_dataset": "MegaScale",
+      "uniprot_id": "P31969"
+    },
+    {
+      "DMS_filename": "norm_data/MEGASCALE_processed_dataset2_3_1QKH.pdb_protein_stability_random_multi.csv",
+      "assay_id": "MEGASCALE_processed_dataset2_3_1QKH.pdb_protein_stability",
+      "assay_modality": "stability_assay",
+      "candidate_count": 100,
+      "fitness_subtype": "folding_stability_deltaG_deltaDeltaG",
+      "fitness_type": "stability",
+      "primary_task_class": "stability",
+      "readout_subclass": "folding_free_energy_stability_readout",
+      "sequence_length": "68.0",
+      "source_dataset": "MegaScale",
+      "uniprot_id": "P80381"
+    }
+  ],
+  "selected_at": "2026-11-14T18:39:50.975025+00:00",
+  "selection_rule": "eligible stability assays sorted by assay_id after excluding the two user-removed FLAb thermostability assays",
+  "setting": "T2_measurement_free_multi_mutant_ranking"
+}
